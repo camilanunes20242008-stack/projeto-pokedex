@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #ffdcfa;
+    background-image: url("https://i.pinimg.com/1200x/92/e3/ba/92e3ba5c2c05f87d0efefd7e495f7e35.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container {
+    background-color: rgb(255, 206, 247);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgb(240, 151, 228);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    color: #640c8d;
+    margin-bottom: 20px;
+}
+
+.pesquisa {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#pokemon {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 15px;
+    border: 2px solid #ffb1ff;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+#pokemon:focus {
+    border-color: #c95bc4;
+}
+
+#btn-pesquisar {
+    padding: 10px 20px;
+    background-color: #ec8fe8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btn-pesquisar:hover {
+    background-color: #d673d2;
+}
+
+#mensagem {
+    color: #d32f2f;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+#pokemon-sprite {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+#pokemon-nome {
+    text-transform: capitalize;
+    color: #f49fff;
+    margin: 10px 0;
+}
+
+.card p {
+    display: grid;
+    grid-template-columns: auto 1fr auto 1fr;
+    gap: 8px;
+    margin: 8px 0;
+    color: #4e075f;
+    text-align: left;
+}
